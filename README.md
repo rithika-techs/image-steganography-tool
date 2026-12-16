@@ -2,6 +2,10 @@
 
 Hide and extract messages in images using LSB steganography. Built with Python, Pillow, NumPy and Streamlit.
 
+## Screenshots
+![Hide message](hide.png)
+![Extract message](extract.png)
+
 ## Run
 ```
 pip install -r requirements.txt
